@@ -1,0 +1,19 @@
+给定王者荣耀3v3对局中的实时盘面信息，作为主玩家的助手，请给出决策建议。
+
+# 盘面信息
+<game_state>
+{game_state}
+</game_state>
+
+# 思考要点
+请结合英雄状态、发育状态、兵线态势、防御塔状态、野区资源、队友位置、敌方威胁、当前节奏、风险收益和关键目标优先级进行判断。
+
+# 输出要求
+先给出简洁但具体的思考过程，放入 <think> </think>。
+然后从候选选项中选择 1 个最合适的宏观动作，放入 <answer> </answer>。
+<answer> 中只能填写候选动作原文，不要添加解释。
+
+# 候选选项
+<action_candidates>
+{action_candidates}
+</action_candidates>

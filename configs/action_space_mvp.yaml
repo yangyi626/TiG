@@ -1,0 +1,45 @@
+actions:
+  - id: 0
+    name: None
+    desc: No meaningful macro action.
+    priority: 0
+  - id: 1
+    name: Attack Enemy Tower
+    desc: Deal damage to enemy turret.
+    priority: 85
+  - id: 2
+    name: Attack Enemy Crystal
+    desc: Deal damage to enemy crystal/base.
+    priority: 100
+  - id: 3
+    name: Defend Own Tower
+    desc: Defend allied turret.
+    priority: 83
+  - id: 4
+    name: Defend Own Crystal
+    desc: Defend allied crystal/base.
+    priority: 95
+  - id: 5
+    name: Attack Enemy Hero
+    desc: Damage enemy hero.
+    priority: 75
+  - id: 6
+    name: Clear Minions
+    desc: Clear lane minions.
+    priority: 55
+  - id: 7
+    name: Farm Jungle
+    desc: Clear jungle camps or monsters.
+    priority: 45
+  - id: 8
+    name: Attack Tyrant
+    desc: Attack major neutral objective.
+    priority: 80
+  - id: 9
+    name: Group
+    desc: Move or gather with teammates.
+    priority: 35
+  - id: 10
+    name: Recall
+    desc: Recall or return to fountain.
+    priority: 30
